@@ -1,0 +1,1 @@
+請參考 [Ruby / Rails 中的 ! 與 ?](http://www.growthschool.com/posts/7-in-the-ruby-rails-and)
