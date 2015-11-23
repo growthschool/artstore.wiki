@@ -23,3 +23,7 @@
 [為什麼教材網站裡面的 rails console 畫面那麼漂亮？怎麼做的](https://github.com/growthschool/artstore/wiki/%E7%82%BA%E4%BB%80%E9%BA%BC%E6%95%99%E6%9D%90%E7%B6%B2%E7%AB%99%E8%A3%A1%E9%9D%A2%E7%9A%84-rails-console-%E7%95%AB%E9%9D%A2%E9%82%A3%E9%BA%BC%E6%BC%82%E4%BA%AE%EF%BC%9F%E6%80%8E%E9%BA%BC%E5%81%9A%E7%9A%84)
 
 [要怎麼要讓我的 iTerm2 可以呈現教材網站一樣的畫面](https://github.com/growthschool/artstore/wiki/%E8%A6%81%E6%80%8E%E9%BA%BC%E8%A6%81%E8%AE%93%E6%88%91%E7%9A%84-iTerm2-%E5%8F%AF%E4%BB%A5%E5%91%88%E7%8F%BE%E6%95%99%E6%9D%90%E7%B6%B2%E7%AB%99%E4%B8%80%E6%A8%A3%E7%9A%84%E7%95%AB%E9%9D%A2)
+
+[升級到 10.11 El Capitan 後, 整個開發環境故障了](https://github.com/growthschool/artstore/wiki/%E5%8D%87%E7%B4%9A%E5%88%B0-10.11-El-Capitan-%E5%BE%8C,-%E6%95%B4%E5%80%8B%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83%E6%95%85%E9%9A%9C%E4%BA%86)
+
+[如果要重新練習作業，該怎麼做?](https://github.com/growthschool/artstore/wiki/%E5%A6%82%E6%9E%9C%E8%A6%81%E9%87%8D%E6%96%B0%E7%B7%B4%E7%BF%92%E4%BD%9C%E6%A5%AD%EF%BC%8C%E8%A9%B2%E6%80%8E%E9%BA%BC%E5%81%9A%3F)
