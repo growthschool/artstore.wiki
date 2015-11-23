@@ -27,3 +27,7 @@
 [升級到 10.11 El Capitan 後, 整個開發環境故障了](https://github.com/growthschool/artstore/wiki/%E5%8D%87%E7%B4%9A%E5%88%B0-10.11-El-Capitan-%E5%BE%8C,-%E6%95%B4%E5%80%8B%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83%E6%95%85%E9%9A%9C%E4%BA%86)
 
 [如果要重新練習作業，該怎麼做?](https://github.com/growthschool/artstore/wiki/%E5%A6%82%E6%9E%9C%E8%A6%81%E9%87%8D%E6%96%B0%E7%B7%B4%E7%BF%92%E4%BD%9C%E6%A5%AD%EF%BC%8C%E8%A9%B2%E6%80%8E%E9%BA%BC%E5%81%9A%3F)
+
+[我的 Rails 專案做了哪些資料庫設定？要怎麼看?](https://github.com/growthschool/artstore/wiki/%E6%88%91%E7%9A%84-Rails-%E5%B0%88%E6%A1%88%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E8%B3%87%E6%96%99%E5%BA%AB%E8%A8%AD%E5%AE%9A%EF%BC%9F%E8%A6%81%E6%80%8E%E9%BA%BC%E7%9C%8B%3F)
+
+[我要怎麼在 Rails 裡面把數字加上千位數符號？](https://github.com/growthschool/artstore/wiki/%E6%88%91%E8%A6%81%E6%80%8E%E9%BA%BC%E5%9C%A8-Rails-%E8%A3%A1%E9%9D%A2%E6%8A%8A%E6%95%B8%E5%AD%97%E5%8A%A0%E4%B8%8A%E5%8D%83%E4%BD%8D%E6%95%B8%E7%AC%A6%E8%99%9F%EF%BC%9F)
