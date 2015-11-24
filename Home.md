@@ -44,3 +44,5 @@
 [為什麼做第二週的作業，點訂單列表會錯誤？](https://github.com/growthschool/artstore/wiki/%E7%82%BA%E4%BB%80%E9%BA%BC%E5%81%9A%E7%AC%AC%E4%BA%8C%E9%80%B1%E7%9A%84%E4%BD%9C%E6%A5%AD%EF%BC%8C%E9%BB%9E%E8%A8%82%E5%96%AE%E5%88%97%E8%A1%A8%E6%9C%83%E9%8C%AF%E8%AA%A4%EF%BC%9F)
 
 [@current_cart ||= find_cart 中間的『||=』是什麼意思？](https://github.com/growthschool/artstore/wiki/@current_cart-%7C%7C=-find_cart-%E4%B8%AD%E9%96%93%E7%9A%84%E3%80%8E%7C%7C=%E3%80%8F%E6%98%AF%E4%BB%80%E9%BA%BC%E6%84%8F%E6%80%9D%EF%BC%9F)
+
+[routes 裡面 member 跟 collection 的差別是什麼?](https://github.com/growthschool/artstore/wiki/routes-%E8%A3%A1%E9%9D%A2-member-%E8%B7%9F-collection-%E7%9A%84%E5%B7%AE%E5%88%A5%E6%98%AF%E4%BB%80%E9%BA%BC%3F)
