@@ -36,6 +36,8 @@
 
 [為什麼我實作圖片上傳功能會有錯誤？](https://github.com/growthschool/artstore/wiki/%E7%82%BA%E4%BB%80%E9%BA%BC%E6%88%91%E5%AF%A6%E4%BD%9C%E5%9C%96%E7%89%87%E4%B8%8A%E5%82%B3%E5%8A%9F%E8%83%BD%E6%9C%83%E6%9C%89%E9%8C%AF%E8%AA%A4%EF%BC%9F)
 
+[為什麼我點擊商品頁面時，如果該商品尚未上傳圖片就會跳錯誤？](https://github.com/growthschool/artstore/wiki/%E7%82%BA%E4%BB%80%E9%BA%BC%E6%88%91%E9%BB%9E%E6%93%8A%E5%95%86%E5%93%81%E9%A0%81%E9%9D%A2%E6%99%82%EF%BC%8C%E5%A6%82%E6%9E%9C%E8%A9%B2%E5%95%86%E5%93%81%E5%B0%9A%E6%9C%AA%E4%B8%8A%E5%82%B3%E5%9C%96%E7%89%87%E5%B0%B1%E6%9C%83%E8%B7%B3%E9%8C%AF%E8%AA%A4%EF%BC%9F)
+
 
 ## Week2
 
